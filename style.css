@@ -1,0 +1,161 @@
+img { 
+    width: 100%;
+    Height: 65%;
+    object-fit: cover; 
+}
+body { 
+    font-family: 'Lexend', Arial, sans-serif; /* Adds the modern clean font face */
+    background-color: #f5f9f7; /* Changes the background to a soft off-white sage */
+    color: #1f2a38; /* Changes main text to a readable dark gray charcoal */
+}
+/* Sets all the main titles to use the deep trust teal from the logo */
+h1, h2, h3 {
+    color: #1b4d4f; /* Deep trust teal */
+}
+
+/*Sets the background color of your big hero banner section */
+.hero-container {
+    background-color: #ccd7d2; /* Matches the sofy minty sage green from the logo */
+}
+
+/* Sets beackground color of the middle safety banner */
+.trust-banner { 
+    background-color: #1b4d4f; /*matches the deep dark teal */
+    color: #ffffff; /* matches the white safety text so it stands out*/
+}
+my-button { 
+    background-color: darkgreen;
+    border: none;
+    color: rgb(100, 146, 171);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3; /*smooth color change */
+}
+/* Global Reset & Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+    color: #2c3e50;
+}
+
+/* Navbar Styiling */
+.navbar {
+    display: flex;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    background-color: rbga(225, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #eaeaea;
+}
+.logo {
+    font-size: 700;
+    font-weight: 1.4rem;
+    color: #1b4d4f; /* Modern deep teal/navy tone */
+}
+li{
+    float: center;
+}
+.nav-links a {
+    text-decoration: solid;
+    justify-content: space-between; /* Space out the links to oppiste ends */
+    list-style: none;
+    gap: 40px;
+    color: #1b4f1d;
+    display:inline-block;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+/*style navigation links on hover */
+.navbar a:hover {
+   Display: flex;
+   align-items:  center;
+   cursor: pointer;
+    color: #133738; /* Darker shade for hover effect */
+}
+
+.hero-container {
+    align-items: center;
+    justify-content: center;
+    background-image: url(' ');
+    background-size: cover;
+    background-position: center;
+}
+    
+.horizontal-paragraphs { 
+    display: flex; /* forces the paragraphs to be side by side instead of stacked on top of each other */
+    gap: 20px; /*adds space between paragraphs */
+    justify-content: space-between; /* space out the paragraphs to opposite ends of the container */ 
+}
+
+.horizontal-paragraphs .column {
+    flex: 1; /* makes each paragraph take up an equal amount of space */
+}
+
+/* White Content Overlay Card *?
+.info-card {
+background-color: #fffffff;
+padding: 45px;
+border-radius: 12px;
+max-width: 550px;
+box-shadow: 0 8px 24px rgba (0, 0, o, 0.15);
+}
+.info-card h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    color: #1b4d4f; 
+    line-heigght: 1.1;
+}
+.info-card p {
+    font-size: 1.1rem;
+    margin-bottom: 30x;
+    color: #666666;
+    libe-height: 1.5;
+}
+
+/* Button Group Layout */
+.button-group {
+    display: flex;
+    gap: 315x;
+}
+
+.btn {
+    background-color: #1b4d4f;
+    color: #ffffff;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth color change */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.btn:hover {
+    background-color: #133738; 
+}
+.arrorw {
+    font-weight: 400;
+    opacity: 0.8;
+}
